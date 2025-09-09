@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap');
+
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+h1,
+h2 {
+    font-family: "Noto Serif", serif;
+    font-optical-sizing: auto;
+    font-weight: 00;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h3 {
+    font-family: "Epunda Slab", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.navbar {
+    transition: background-color 0.3s ease;
+    background-color: transparent ;
+}
+
+.navbar.scrolled {
+    background-color: #332437 !important;
+    /* change to your preferred color */
+}
+.newNav{
+    background-color: #332437;
+}
+.blogNav {
+    background-color: #332437 !important;
+}
+
+.sign {
+    font-family: "Cedarville Cursive", cursive;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.mainColor {
+    color: #332437;
+}
+
+.tabs {
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    font-weight: bolder;
+}
+
+.myBtn {
+    background: #332437;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bolder;
+}
+
+.btnHover {
+    border: 1px solid #332437;
+    background-color: #332437;
+}
+
+.btnHover:hover {
+    background-color: #332437 !important;
+    border: 1px solid #332437;
+    color: white !important;
+}
+/* swiper */
+/* ✅ CSS */
+.mySwiper {
+  width: 100%;
+  height: 100vh;
+}
+
+.swiper-slide {
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px;
+}
+
+.slide-content {
+    margin-top: 200px;
+    margin-left: 100px;
+  animation: fadeInUp 2s ease forwards;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.swiper-slide-active .slide-content {
+  animation: fadeInUp 1s ease forwards;
+}
+
+/* ✅ Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+footer {
+    background-color: #332437;
+}
+
+footer p {
+    color: white;
+}
+
+footer a {
+    color: white;
+}
+
+.footer .social-media i {
+    margin-right: 10px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+/* about section */
+.about-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.about-img {
+  transition: transform 0.5s ease;
+}
+
+.about-img-wrapper:hover .about-img {
+  transform: scale(1.05) rotate(1deg);
+}
+
+/* Overlay for subtle shine */
+.img-overlay {
+  position: absolute;
+  top:0; left:0; width:100%; height:100%;
+  background: linear-gradient(to top right, rgba(255,255,255,0.15), rgba(255,255,255,0));
+  pointer-events: none;
+}
+
+/* Text Highlight */
+.highlight {
+  color: #e07b39;
+  font-weight: 600;
+}
+
+
+/* Responsive Text */
+@media(max-width: 767px){
+  .fs-5 {
+    font-size: 1rem;
+  }
+}
+/* menu */
+.menu-card {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card-img-top {
+  transition: transform 0.5s ease;
+}
+
+.menu-card:hover .card-img-top {
+  transform: scale(1.05) rotate(1deg);
+}
+
+/* Animation on scroll using Animate.css classes */
+.menu-card {
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeInUp 0.8s forwards;
+  animation-delay: var(--delay);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Delay for each card */
+.col-md-4:nth-child(1) { --delay: 0s; }
+.col-md-4:nth-child(2) { --delay: 0.2s; }
+.col-md-4:nth-child(3) { --delay: 0.4s; }
+.col-md-4:nth-child(4) { --delay: 0.6s; }
+.col-md-4:nth-child(5) { --delay: 0.8s; }
+.col-md-4:nth-child(6) { --delay: 1s; }
+
+/* Responsive */
+@media(max-width: 767px){
+  .fs-5 {
+    font-size: 1rem;
+  }
+}
+/* contact */
+.submit-btn {
+    background: linear-gradient(135deg, #332437, #4a335a);
+    border-radius: 50px;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 10px rgba(51,36,55,0.4);
+  }
+  .submit-btn:hover {
+    background: linear-gradient(135deg, #4a335a, #332437);
+    box-shadow: 0 0 20px rgba(51,36,55,0.7);
+    transform: translateY(-3px);
+  }

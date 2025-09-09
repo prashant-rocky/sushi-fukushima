@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>Sushi Fukushima | Reservation</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/images/headerLogo.png" alt="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ms-3">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="menu.html">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <a href="reservation.html">
+                        <button class="myBtn  ms-3">Book table</button>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- ✅ HTML -->
+    <section class="mainSlider text-white py-5" style="background-image: url(assets/images/reservationBanner.jpg);">
+        <div class="container d-flex text-center py-5 my-5">
+            <div class="contentBox d-block">
+
+                <h1>Reservation </h1>
+                <h3 class="py-2">Your Seat Awaits</h3>
+                <p>
+                    Secure your place at Sushi Fukushima and enjoy an intimate omakase experience crafted with
+                    precision,<br> passion, and seasonal flavors.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section id="reservation" class="py-5" style="background-color:#f7f7f7;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold" style="color:#332437;">Book a Table</h2>
+                <p class="text-muted">Reserve your seat and enjoy an unforgettable sushi experience.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="p-4 rounded-4 shadow-lg bg-white animate__animated animate__fadeIn">
+                        <form id="reservationForm" onsubmit="showReservationThankYou(event)">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="resName" class="form-label fw-semibold"
+                                        style="color:#332437;">Name</label>
+                                    <input type="text" class="form-control border-2" id="resName"
+                                        placeholder="Enter your name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="resEmail" class="form-label fw-semibold"
+                                        style="color:#332437;">Email</label>
+                                    <input type="email" class="form-control border-2" id="resEmail"
+                                        placeholder="Enter your email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="resPhone" class="form-label fw-semibold"
+                                        style="color:#332437;">Phone</label>
+                                    <input type="tel" class="form-control border-2" id="resPhone"
+                                        placeholder="Enter your phone number" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="resDate" class="form-label fw-semibold"
+                                        style="color:#332437;">Date</label>
+                                    <input type="date" class="form-control border-2" id="resDate" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="resTime" class="form-label fw-semibold"
+                                        style="color:#332437;">Time</label>
+                                    <input type="time" class="form-control border-2" id="resTime" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="resGuests" class="form-label fw-semibold"
+                                        style="color:#332437;">Guests</label>
+                                    <select class="form-select border-2" id="resGuests" required>
+                                        <option selected disabled>Choose</option>
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                        <option>4</option>
+                                        <option>5+</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="resMessage" class="form-label fw-semibold"
+                                        style="color:#332437;">Special Requests</label>
+                                    <textarea class="form-control border-2" id="resMessage" rows="3"
+                                        placeholder="Write any special requests"></textarea>
+                                </div>
+                                <div class="col-12 text-center mt-3">
+                                    <button type="submit" class="btn px-5 py-3 fw-bold text-white submit-btn">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <!-- Thank You Card -->
+                        <div id="reservationThankYou" class="mt-4 p-4 rounded-4 shadow-lg text-center animate__animated"
+                            style="display:none; background-color:#332437; color:#fff;">
+                            <h4 class="fw-bold mb-2">🎉 Thank You!</h4>
+                            <p>Your reservation has been successfully submitted.<br>We look forward to seeing you soon!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer text-white pt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Logo + Description -->
+                <div class="col-md-3">
+                    <div class="footerLogo">
+                        <img src="assets/images/logo.png" alt="error" loading="lazy">
+                        <p class="py-3">
+                            Sushi Fukushima is dedicated to delivering an authentic Japanese dining experience that
+                            combines traditional sushi craftsmanship with modern creativity. Using the finest seasonal
+                            ingredients, our chefs create each dish with passion and precision, offering guests a
+                            memorable culinary journey in the heart of Osaka.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Useful Links -->
+                <div class="col-md-3 px-md-5">
+                    <h3 class="py-3">Useful Links</h3>
+                    <p><a href="index.html" class="text-decoration-none">Home</a></p>
+                    <p><a href="menu.html" class="text-decoration-none">menu</a></p>
+                    <p><a href="Blog.html" class="text-decoration-none">Blogs</a></p>
+                    <p><a href="menu.html" class="text-decoration-none">Menu</a></p>
+                    <p><a href="contact.html" class="text-decoration-none">Contact</a></p>
+                </div>
+
+                <!-- Legal Information -->
+                <div class="col-md-3">
+                    <h3 class="py-3">Legal Information</h3>
+                    <p><a href="cookies.html" class="text-decoration-none">Cookies Policy</a></p>
+                    <p><a href="privacy.html" class="text-decoration-none">Privacy Policy</a></p>
+                    <p><a href="disclaimer.html" class="text-decoration-none">Disclaimer</a></p>
+                    <p><a href="terms&condition.html" class="text-decoration-none">Terms & Conditions</a></p>
+                    <div class="text-start p-2">
+                        <a href="#" id="open_preferences_center" class="text-decoration-none">Update cookies
+                            preferences</a>
+                    </div>
+                </div>
+
+                <!-- Opening Hours -->
+                <div class="col-md-3">
+                    <h3 class="py-3">Opening Hours</h3>
+                    <p>18:00 – 23:00 (Last Order at 22:30)</p>
+                    <p><i class="fas fa-location-dot"></i>1-2-17 Fukushima, Fukushima-ku, Osaka-shi, Osaka
+                        meet Me Umeda Nishi 1F
+                    </p>
+                    <p><i class="fas fa-phone"></i>+81-80-9876-9876</p>
+                    <p><i class="fas fa-envelope"></i> Email: sushi-fukushima.com</p>
+
+                </div>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="row w-100 text-center">
+                <div class="col-md-12">
+                    <div class="text-center py-3">
+                        <p class="mb-0">© 2025 Sushi Fukushima. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script defer src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"></script>
+    <!-- ✅ Bootstrap JS bundle (required for toggler & dropdowns) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/script.js"></script>
+</body>
+
+</html>
