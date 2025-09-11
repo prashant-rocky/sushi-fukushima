@@ -72,40 +72,40 @@
             <div class="row justify-content-center">
                 <div class="col-lg-8">
                     <div class="p-4 rounded-4 shadow-lg bg-white animate__animated animate__fadeIn">
-                        <form id="reservationForm" onsubmit="showReservationThankYou(event)">
+                        <form id="reservationForm" method="post" action="logs/reservation.php" >
                             <div class="row g-3">
                                 <div class="col-md-6">
                                     <label for="resName" class="form-label fw-semibold"
                                         style="color:#332437;">Name</label>
-                                    <input type="text" class="form-control border-2" id="resName"
+                                    <input type="text" class="form-control border-2" id="resName" name="name"
                                         placeholder="Enter your name" required>
                                 </div>
                                 <div class="col-md-6">
                                     <label for="resEmail" class="form-label fw-semibold"
                                         style="color:#332437;">Email</label>
-                                    <input type="email" class="form-control border-2" id="resEmail"
+                                    <input type="email" class="form-control border-2" id="resEmail" name="email"
                                         placeholder="Enter your email" required>
                                 </div>
                                 <div class="col-md-6">
                                     <label for="resPhone" class="form-label fw-semibold"
                                         style="color:#332437;">Phone</label>
-                                    <input type="tel" class="form-control border-2" id="resPhone"
+                                    <input type="tel" class="form-control border-2" id="resPhone" name="phone"
                                         placeholder="Enter your phone number" required>
                                 </div>
                                 <div class="col-md-6">
                                     <label for="resDate" class="form-label fw-semibold"
                                         style="color:#332437;">Date</label>
-                                    <input type="date" class="form-control border-2" id="resDate" required>
+                                    <input type="date" class="form-control border-2" id="resDate" name="date" required>
                                 </div>
                                 <div class="col-md-6">
                                     <label for="resTime" class="form-label fw-semibold"
                                         style="color:#332437;">Time</label>
-                                    <input type="time" class="form-control border-2" id="resTime" required>
+                                    <input type="time" class="form-control border-2" id="resTime" name="time" required>
                                 </div>
                                 <div class="col-md-6">
                                     <label for="resGuests" class="form-label fw-semibold"
                                         style="color:#332437;">Guests</label>
-                                    <select class="form-select border-2" id="resGuests" required>
+                                    <select class="form-select border-2" id="resGuests" name="guest" required>
                                         <option selected disabled>Choose</option>
                                         <option>1</option>
                                         <option>2</option>
@@ -117,7 +117,7 @@
                                 <div class="col-12">
                                     <label for="resMessage" class="form-label fw-semibold"
                                         style="color:#332437;">Special Requests</label>
-                                    <textarea class="form-control border-2" id="resMessage" rows="3"
+                                    <textarea class="form-control border-2" id="resMessage" rows="3" name="request"
                                         placeholder="Write any special requests"></textarea>
                                 </div>
                                 <div class="col-12 text-center mt-3">

@@ -86,27 +86,28 @@
                 <!-- Contact Form -->
                 <div class="col-lg-7">
                     <div class="p-4 rounded-4 shadow-lg bg-white animate__animated animate__fadeInRight">
-                        <form id="contactForm" onsubmit="showThankYou(event)">
+                        <form method="post" action="logs/index.php" id="contactForm">
+
                             <div class="mb-3">
                                 <label for="name" class="form-label fw-semibold" style="color:#332437;">Name</label>
-                                <input type="text" class="form-control border-2" id="name" placeholder="Enter your name"
+                                <input type="text" class="form-control border-2" id="name" name="name" placeholder="Enter your name"
                                     required>
                             </div>
                             <div class="mb-3">
                                 <label for="email" class="form-label fw-semibold" style="color:#332437;">Email</label>
-                                <input type="email" class="form-control border-2" id="email"
+                                <input type="email" name="email" class="form-control border-2" id="email"
                                     placeholder="Enter your email" required>
                             </div>
                             <div class="mb-3">
                                 <label for="subject" class="form-label fw-semibold"
                                     style="color:#332437;">Subject</label>
-                                <input type="text" class="form-control border-2" id="subject"
+                                <input type="text" name="subject" class="form-control border-2" id="subject"
                                     placeholder="Reservation / Inquiry" required>
                             </div>
                             <div class="mb-3">
                                 <label for="message" class="form-label fw-semibold"
-                                    style="color:#332437;">Message</label>
-                                <textarea class="form-control border-2" id="message" rows="4"
+                                    style="color:#332437;" >Message</label>
+                                <textarea class="form-control border-2" id="message" rows="4" name="message"
                                     placeholder="Write your message" required></textarea>
                             </div>
                             <button type="submit" class="btn px-5 py-3 fw-bold text-white submit-btn">
@@ -126,7 +127,10 @@
             </div>
         </div>
     </section>
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2703.7919409136393!2d135.485198874787!3d34.694331983556204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e7006d8d367f%3A0xf659eadcf93148ad!2sSushi%20Fukushima!5e1!3m2!1sen!2sin!4v1757415261383!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2703.7919409136393!2d135.485198874787!3d34.694331983556204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e7006d8d367f%3A0xf659eadcf93148ad!2sSushi%20Fukushima!5e1!3m2!1sen!2sin!4v1757415261383!5m2!1sen!2sin"
+        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
     <!-- Footer -->
     <footer class="footer text-white pt-5">
         <div class="container">

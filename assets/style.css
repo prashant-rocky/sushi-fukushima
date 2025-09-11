@@ -238,3 +238,72 @@ footer a {
     box-shadow: 0 0 20px rgba(51,36,55,0.7);
     transform: translateY(-3px);
   }
+  /* ==============================
+   Thank You Card Styles
+============================== */
+
+#thankYouCard {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(135deg, #4a335a, #332437);
+    color: #fff;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+#thankYouCard h4 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#thankYouCard p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+#thankYouCard .btn {
+    padding: 12px 25px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    min-width: 140px;
+}
+
+#thankYouCard .btn.btn-light {
+    background-color: #fff;
+    color: #332437;
+    border: none;
+}
+
+#thankYouCard .btn.btn-light:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Optional: Fade In Up Animation */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Button Container Flex */
+#thankYouCard .btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
